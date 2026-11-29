@@ -8,7 +8,7 @@
 
 ### ビルド・テスト
 
-- [ ] `dotnet build TxtToVoice.sln -c Release` が警告なしで成功する
+- [ ] `dotnet build TxtToVoice/TxtToVoice.csproj -c Release` が警告なしで成功する（リポジトリに `.sln` は無く、CI と同じくプロジェクト指定でビルドする）
 - [ ] `dotnet test TxtToVoice.Core.Tests/TxtToVoice.Core.Tests.csproj -c Release` が全件 Pass する
 - [ ] `dotnet test TxtToVoice.Tests/TxtToVoice.Tests.csproj -c Release --filter "Category!=RequiresEngine"` が全件 Pass する
 - [ ] `openjtalk-engine-test.yml` ワークフローの RequiresEngine テストが全件 Pass する
